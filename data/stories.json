@@ -1,0 +1,31 @@
+{
+  "date": "28 November 2026",
+  "weekday": "Saturday",
+  "stories": [
+    {
+      "region": "Afghanistan",
+      "sources": ["Reuters", "AP", "BBC"],
+      "text": "Kunar: officials said a blast near an Asadabad school killed 10 and wounded 110, most of them children. Authorities said it appeared to start at a mining-company explosives depot."
+    },
+    {
+      "region": "Taiwan",
+      "sources": ["Reuters", "AP", "Guardian"],
+      "text": "Local elections: DPP won 10 of 22 cities and counties, up from 5; KMT won 11 and kept Taipei and New Taipei. Taiwan's defence ministry reported 33 Chinese military aircraft and 8 warships around the island in 24 hours."
+    },
+    {
+      "region": "Peru and Ecuador",
+      "sources": ["AP", "Euronews"],
+      "text": "Rivers overflowed on Saturday, with rescues, evacuations and road closures after weeks of El Niño rain. Ecuador's risk agency said at least 34 people had died since late August. Flooding disrupted Sunday's local elections."
+    },
+    {
+      "region": "Albania",
+      "sources": ["AP", "Euronews", "Politico"],
+      "text": "Thousands in Tirana called for Prime Minister Edi Rama to resign on Independence Day. Police used tear gas and water cannons after some protesters threw rocks and petrol bombs; the health ministry said 30 were injured."
+    },
+    {
+      "region": "Law of the Sea",
+      "sources": ["ITLOS", "UN News"],
+      "text": "The International Tribunal for the Law of the Sea, by 18 votes to 3, rejected Argentina's request to halt the Sea Lion oil project near the Falkland Islands (Malvinas). It found no prima facie jurisdiction, as the case could not be separated from sovereignty. The UK said drilling will not start before 21 March 2027."
+    }
+  ]
+}
